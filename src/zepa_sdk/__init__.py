@@ -154,6 +154,30 @@ class ZepaClient:
     def clean(self, path: str = ".", cwd: Optional[str] = None) -> RawResult:
         return self.run_raw(["clean", path], cwd=cwd)
 
+    def pkg_search(self, q: str, cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["pkg", "search", q], cwd=cwd)
+
+    def pkg_info(self, name: str, cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["pkg", "info", name], cwd=cwd)
+
+    def pkg_outdated(self, path: str = ".", cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["pkg", "outdated", path], cwd=cwd)
+
+    def pkg_update(self, path: str = ".", cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["pkg", "update", path], cwd=cwd)
+
+    def pkg_doctor(self, path: str = ".", cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["pkg", "doctor", path], cwd=cwd)
+
+    def web(self, args: Sequence[str] = (), cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["web", *args], cwd=cwd)
+
+    def db(self, args: Sequence[str] = (), cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["db", *args], cwd=cwd)
+
+    def new_project(self, name: str, cwd: Optional[str] = None) -> RawResult:
+        return self.run_raw(["new", name], cwd=cwd)
+
     def version(self, cwd: Optional[str] = None) -> str:
         r = self.run_raw(["--version"], cwd=cwd)
         if r.code != 0:

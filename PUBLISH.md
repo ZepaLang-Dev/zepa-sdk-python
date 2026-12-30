@@ -1,4 +1,4 @@
-# Publish zepa-sdk 0.2.0 to PyPI — Smith steps
+# Publish zepa-sdk 0.3.0 to PyPI — Smith steps
 
 Status 2026-12-24: prepared locally only. Nothing published, no PyPI
 account/token created by Muse, nothing pushed. Tests pass against a
@@ -6,7 +6,7 @@ fake `zepa` CLI; a real-`zepa`-binary integration test is NOT done yet.
 Name check 2026-12-24: `zepa-sdk` showed no PyPI package page in web
 search (search-checked only, not an API 404 proof) — the first upload
 is what claims it, and reserved/similarity filters can still block it.
-Version 0.2.0 files can never be re-uploaded once published, so do the
+Version 0.3.0 files can never be re-uploaded once published, so do the
 TestPyPI rehearsal first if you want a practice run.
 
 The workflow `.github/workflows/publish.yml` supports both routes and
@@ -40,7 +40,7 @@ sdist + wheel, `twine check`, then publishes. Manual trigger only
    test in a clean venv: `pip install zepa-sdk`, then
    `python -c "from zepa_sdk import ZepaClient; print(ZepaClient().binary)"`
    (prints `zepa`; a real `zepa` binary is still needed for CLI calls).
-   Tag `v0.2.0` in the repo.
+   Tag `v0.3.0` in the repo.
 
 ## Route B — API token fallback (only if Trusted Publishing is blocked)
 
