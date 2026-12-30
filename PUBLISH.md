@@ -1,7 +1,7 @@
 # Publish zepa-sdk 0.3.0 to PyPI — Smith steps
 
-Status 2026-12-31: 0.2.0 is published on PyPI (name claimed); repo
-main is 0.3.0, pending publish. The account / trusted-publisher (or
+Status 2026-12-31: 0.3.0 is published on PyPI (name claimed); repo
+repo main matches. The account / trusted-publisher (or
 token) setup from the 0.2.0 publish should be reused — Route A steps
 1–3 below are only for a fresh setup. Tests pass against a fake
 `zepa` CLI; a real-`zepa`-binary integration test is NOT done yet.
