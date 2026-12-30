@@ -4,7 +4,8 @@ Stdlib-only Python (>=3.10) SDK for the
 [Zepa](https://zepalang-dev.github.io/Zepa-Docs/) programming language:
 CLI client with structured JSON diagnostics + AI-agent tool SDK.
 
-Status: v0.3.0. Requires a `zepa` binary on PATH (or pass
+Status: repo main is v0.3.0, pending publish — PyPI latest is 0.2.0
+(see Install). Requires a `zepa` binary on PATH (or pass
 `binary=`) — download Zepa v2.14.0 from
 https://github.com/hidecard/zepa/releases/tag/v2.14.0 or build from
 source. Honest status: the shipped CLI is still the Rust reference
@@ -18,6 +19,9 @@ native `[permissions]` enforcement is a later increment.
 ```bash
 pip install zepa-sdk
 ```
+
+That installs the published 0.2.0 today. Repo main is 0.3.0, pending
+publish; the same command will get 0.3.0 once it lands.
 
 ## CLI client
 
